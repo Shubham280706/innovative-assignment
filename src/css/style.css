@@ -59,6 +59,11 @@
     font-family: 'Outfit', sans-serif;
 }
 
+@keyframes pageLoad {
+    0% { opacity: 0; transform: translateY(15px); filter: blur(8px); }
+    100% { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+
 body {
     background: var(--bg-gradient);
     background-attachment: fixed;
@@ -66,6 +71,11 @@ body {
     overflow-x: hidden;
     line-height: 1.6;
     min-height: 100vh;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%236366f1" stroke="white" stroke-width="1.5"><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>') 3 3, auto;
+}
+
+button, select, input, .prio-btn, .mini-btn-flat, .theme-toggle, a {
+    cursor: pointer;
 }
 
 /* Glassmorphism Utilities */
@@ -182,6 +192,7 @@ body {
     overflow-y: auto; /* Fix scrolling */
     display: flex;
     flex-direction: column;
+    animation: pageLoad 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .glow-sphere {
@@ -332,6 +343,7 @@ body {
     flex-direction: column;
     padding: 1.5rem;
     gap: 1.5rem;
+    animation: pageLoad 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .sim-header {
