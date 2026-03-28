@@ -1,0 +1,20 @@
+{
+  "name": "nexos-simulator",
+  "version": "1.0.0",
+  "description": "Professional CPU Scheduling Simulator",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "os",
+    "scheduling",
+    "simulator"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
