@@ -71,3 +71,4 @@ You only need Node.js installed to run the local development server.
 2. **Add Processes**: Use the Process Control panel to input Burst Time, Arrival Time, and Priority, or click **Load Demo** to populate a test batch.
 3. **Select Algorithm**: Choose an algorithm from the dropdown. (RR and MLFQ will reveal additional Quantum settings).
 4. **Run Simulation**: Click **Play** on the Process States board to watch the live simulation, or adjust the speed slider to slow down the animations.
+# Innovative-assigment-
